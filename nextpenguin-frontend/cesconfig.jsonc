@@ -1,0 +1,31 @@
+// This is an optional configuration file used primarily for debugging purposes when reporting issues.
+// It is safe to delete this file as it does not affect the functionality of your application.
+{
+  "cesVersion": "2.21.3",
+  "projectName": "nextpenguin-frontend",
+  "packages": [
+    {
+      "name": "nativewind",
+      "type": "styling"
+    }
+  ],
+  "flags": {
+    "noGit": false,
+    "noInstall": false,
+    "overwrite": false,
+    "importAlias": true,
+    "packageManager": "pnpm",
+    "eas": false,
+    "publish": false
+  },
+  "packageManager": {
+    "type": "pnpm",
+    "version": "11.5.0"
+  },
+  "os": {
+    "type": "Linux",
+    "platform": "linux",
+    "arch": "arm64",
+    "kernelVersion": "6.19.13-jg-2-qcom-x1e"
+  }
+}

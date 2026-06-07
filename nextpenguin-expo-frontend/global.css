@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* If you need custom app themes down the line, you write them here like this: */
+@theme {
+  --color-brand-penguin: #f59e0b;
+}

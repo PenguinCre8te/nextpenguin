@@ -1,0 +1,12 @@
+name = "nextpenguin-backend"
+main = "src/index.ts"
+compatibility_date = "2026-06-05"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nextpenguin-db"
+database_id = "9a570229-1c65-4fcd-9964-99ec4914df09"
+migration_dir = "migrations"
+
+[vars]
+ADMIN_SECRET = "refreshdatabaseeee"
